@@ -1,0 +1,43 @@
+name: Fehlerbericht
+description: Melde einen Fehler, damit wir ihn beheben können.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Meldung! Sicherheitslücken bitte **nicht** hier melden, sondern über die Sicherheitsrichtlinie.
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Was ist passiert?
+      description: Beschreibe den Fehler kurz und klar.
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Schritte zur Reproduktion
+      placeholder: |
+        1. Gehe zu …
+        2. Klicke auf …
+        3. Fehler erscheint
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Erwartetes Verhalten
+    validations:
+      required: true
+  - type: textarea
+    id: umgebung
+    attributes:
+      label: Umgebung
+      description: Version oder Commit, Betriebssystem, Browser usw.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Screenshots
+      description: Logs werden automatisch als Code formatiert. Bitte vorher sensible Daten entfernen.
+      render: shell
