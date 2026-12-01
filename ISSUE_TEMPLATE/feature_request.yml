@@ -1,0 +1,27 @@
+name: Feature-Wunsch
+description: Schlage eine neue Funktion oder Verbesserung vor.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem soll gelöst werden?
+      description: Beschreibe den Bedarf aus Sicht der Nutzer.
+    validations:
+      required: true
+  - type: textarea
+    id: loesung
+    attributes:
+      label: Vorgeschlagene Lösung
+    validations:
+      required: true
+  - type: textarea
+    id: alternativen
+    attributes:
+      label: Betrachtete Alternativen
+  - type: textarea
+    id: kontext
+    attributes:
+      label: Zusätzlicher Kontext
+      description: Mockups, Links, Beispiele usw.
